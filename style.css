@@ -1,0 +1,577 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+
+    --bgcolor:rgb(18, 59, 106); 
+    --fnt-size:1.5rem;
+    --hovercolor:rgb(47, 84, 121);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{scroll-behavior: smooth;}
+
+body{
+    min-height: 100vh;
+    background-image: radial(steelblue, white);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+img{
+    display:block;
+}
+
+
+/* NAV SECTION */
+
+header img{
+    /* padding: -1.5rem; */
+    /* place-content: center; */
+    float:left;  
+}
+
+header{
+   border-bottom: 5px solid rgb(162, 168, 176);
+    padding: 1.5rem;
+    background-color: var(--bgcolor);
+    color: white;
+    position: sticky;
+    top: 0;
+   
+}
+
+
+
+.menu{
+   text-align: right;
+    text-decoration: none;
+    
+    /* text-align: right; */
+}
+
+ .menu li{
+    
+ display: inline-block;
+    margin-inline: var(--fnt-size);
+    color: aliceblue;
+    padding-bottom: 1rem;
+    padding-top: 1rem;
+}
+
+.menu li a{
+    text-decoration: none;
+    color: white;
+    font-size: 1.2rem;
+}
+
+.menu li a:hover, .menu li:focus
+.menu li:visited
+{
+   background-color: rgb(219, 209, 204);
+    color: black;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    text-decoration: underline;
+}
+
+
+
+main{
+    flex-grow: 1;
+    
+}
+
+/* IMAGE INTRODUCTION SECTION */
+.container{
+    background-image: url(./img/cover\ page.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+}
+
+.Home{
+    /* display: flex; */
+    padding: 12rem;
+    border: 2px solid rgb(150, 142, 142);
+    background-color: hsla(206, 33%, 18%, 0.586);
+    display: absolute;
+    
+    /* background-image: url(./img/cover\ page.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 100%;
+    text-align: center; */
+}
+
+.Home h1{
+    font-size: 4em;
+    color: aliceblue;
+    background-image: url(./img/sfdfrontppage2.jpg);
+    -webkit-background-clip: text;
+    color: hsla(0, 20%, 98%, 0.696);
+   
+    
+}
+
+.Home p{
+    margin: 10px;
+    font-size: 1.5rem;
+    color: aliceblue;
+    font-style: italic;
+}
+
+.get-started{
+    margin-top: 4rem ;
+}
+
+.get-started a{
+    padding: 20px;
+   background-color:var(--bgcolor);
+   text-decoration: none;
+    color: aliceblue;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.get-started a:hover, .get-started a:focus {
+
+    background-color: rgb(47, 84, 121);
+}
+
+/* WELCOME SECTION */
+
+.welcome{
+    background-color: var(--bgcolor);
+    padding: 3rem;
+   border: 2px solid black;
+   text-align: center;
+   color: aliceblue
+}
+
+.welcome h1{
+    font-size: 1.5rem;
+}
+
+.welcome p{
+    margin: 2rem;
+    word-spacing: 0.5;
+    letter-spacing: .5;
+    font-size: 1.2rem;
+    color: rgb(200, 208, 215);
+   
+}
+
+.find-out-more{
+    margin: 2rem;
+    padding: 10px;
+}
+
+
+.find-out-more a{
+    padding: 20px;
+   padding-left: 3rem;
+   padding-right: 3rem;
+    background-color: white;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* OUR PROCESS SECTION */
+
+.our-process{
+background-color: rgb(255,255,255);
+font-family: Arial, Helvetica, sans-serif;
+font-size:16px;
+letter-spacing: normal;
+padding-bottom: 10px;
+padding-top: 10px;
+text-size-adjust: 100%;
+text-transform: none;
+border-bottom: 2px solid rgb(136, 134, 134);
+margin-left: 3rem;
+margin-right: 3rem;
+margin-top: 2rem;
+margin-bottom: 2rem;
+
+
+
+
+}
+
+.our-process-container{
+    display: block;
+    padding-left: 24px;
+    padding-right:24px;
+ 
+
+}
+
+
+.our-process-container h2{
+color: rgb(7,40,76);
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+font-size: 40px;
+font-weight: bolder;
+letter-spacing: normal;
+line-height: 39.2px;
+margin-bottom: 30px;
+margin-block-end: 40px;
+overflow-wrap: break-word;
+text-align: center;
+text-transform: uppercase;
+
+}
+
+
+ .step{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 30px;
+    padding: 10px;
+    font-size: 16px;
+    letter-spacing: normal;
+    align-items: center;
+    margin:20px;
+    min-width: 100px;
+
+
+
+}
+
+.step:nth-child(3){
+    display: flex;
+    flex-direction: row-reverse;
+    margin-top: 0;
+}
+
+.step img {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+    padding: 10px;
+    font-size: 16px;
+    letter-spacing: normal;
+    align-items: center;
+    margin:20px;
+    min-width: 100px;
+    width: 50%;
+   
+}
+
+
+
+.step-context{
+
+    display: flex;
+    flex-direction: column;
+    /* overflow-wrap: break-word; */
+    /* padding-left: -12px; */
+    word-spacing: 2px;
+    line-height: 1.5;
+    color: rgb(81, 79, 79);
+    text-align: center;
+    font-size: 1rem;
+    /* margin-left: 10px; */
+  
+}
+
+.step-context h4{
+    margin: 0.5rem;
+    padding: 10px;
+    font-size: 1.2rem ;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    overflow-wrap: nowrap;
+    white-space: nowrap;
+}
+
+.step-text{
+    padding: 20px;
+    overflow-wrap: nowrap;
+    line-height: 1.5;
+    margin: -24px;
+    font-size: 18px;
+    word-spacing: 0.5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden;
+
+}
+
+.step-a a{
+display: inline-flex;
+padding: 20px;
+padding-left: 32px;
+padding-right: 32px;
+margin-top: 1.5rem;
+font-family: Verdana, Geneva, Tahoma, sans-serif ;
+text-decoration: none;
+background-color: var(--bgcolor);
+font-size: 14px;
+min-height: 56px;
+text-align: center;
+color: white;
+text-transform: uppercase;
+font-weight: 700;
+border-radius: 10px;
+
+}
+
+.step a:hover, .step-a a:focus{
+background-color: rgb(47, 84, 121) ;
+}
+
+
+/* CLIENT */
+
+.clients{
+   margin: 5px;
+    padding: 10px 0;
+    overflow: hidden;
+     white-space:nowrap;
+
+}
+
+.clients h2{
+    text-align: center;
+    padding: 20px;
+    margin-bottom: .2rem;
+    font-size: 2rem;
+   font-family: Arial, Helvetica, sans-serif;
+   line-height: 1;
+}
+
+.client-img-anim{
+    display:inline-flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-inline: 10px;
+    margin: 5px;
+    gap: 50px;
+    flex-grow: 1; 
+     white-space:nowrap;
+    /* min-width: 100px; */
+}
+
+.client-img-anim img{
+    width: 8%;
+     
+}
+
+/* CLIENT LOGO ANIMATION */
+
+.clients-slide{
+ animation: 15s img-slide linear infinite;
+}
+
+.clients-slide:hover{
+    animation-play-state: paused;
+}
+
+@keyframes img-slide {
+from{
+    transform: translateX(0%);
+}    
+
+to{
+    transform: translateX(-100%);
+}
+
+}
+
+/* SUBSCRIBE SECTION */
+
+.sub-container{
+   
+    /* padding: 4rem; */
+    text-align: center;
+    background-image: url(./img/Subscribe\ background\ img.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.subscribe{
+    padding: 4rem;
+    background-color: hsla(0, 0%, 2%, 0.652) ;
+    
+
+}
+.subscribe h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 2.5rem;
+    font-weight: bold;
+    padding: .5rem;
+    margin-top: -12px;
+    /* margin-bottom: 0.5rem; */
+    color: aliceblue;
+    text-align: center;
+}
+
+.subscribe p{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 1.5rem;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+    color: aliceblue;
+}
+
+.sub-form input , button{
+   /* padding: 1rem; */
+   margin-inline: 10px;
+}
+
+input{
+    width: 40%;
+    background-color: hsla(0, 1%, 22%, 0.623);
+    border: 1px solid gray;
+    color: white;
+    font-size: 18px;
+    padding: 1rem;
+}
+
+::placeholder{
+    color: rgb(255, 252, 252);
+    font-size: 1rem;
+    
+}
+
+button{
+    padding: 1rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    text-transform: uppercase;
+    border-radius: 5px;
+    background-color: var(--bgcolor);
+    color: rgb(251, 251, 251);
+    font-size: 1rem;
+    font-weight: bold;
+   
+}
+
+button:hover, button:focus{
+    background-color: var(--hovercolor);
+    cursor: pointer;
+}
+
+ 
+
+/* FOOTER SECTION */
+footer{
+    padding: 0.5rem;
+    background-color: var(--bgcolor);
+    color: white;
+    position: sticky;
+    top: 0;
+    text-align: center;
+}
+
+.footer-con{
+    padding: 1rem;
+
+}
+
+.privacy{
+    padding-bottom: 1rem;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.privacy a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+
+.privacy a:hover, .privacy a:focus{
+    color:  rgb(176, 175, 175)y;
+}
+
+.footer-con h5{
+    padding: 10px;
+    font-size: 18px;
+    word-spacing: 3px;
+}
+
+.footer-con a{
+    font-size: 16px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: white;
+    text-decoration: none;
+}
+
+.footer-con a:hover{
+    color: rgb(176, 175, 175);
+}
+.copy-right{
+    padding: 1rem;
+    font-family: monospace;
+    font-size: 14px;
+}
+
+
+
+/* .our-process h2{
+    margin:1.5rem  1.5rem;
+    text-align: center;
+    font-size: 2rem;
+    color: var(--bgcolor);  
+}
+
+
+.our-process-container{
+    margin: 2rem 5rem;
+display: flex;
+flex-flow: row; 
+flex-direction: column;
+flex-wrap: wrap;
+padding: 20px;
+white-space: wrap;
+justify-content: space-around;
+gap: 20px;
+border: 2px solid black;
+place-content: center;
+width: 90%;
+height: auto;
+
+}
+  
+.our-process-container img{
+  width: 25%;
+  height:10%;
+}
+
+.step1{
+   display: flex;
+   flex-direction: row;
+   flex-wrap: wrap;
+   font-family: Arial, Helvetica, sans-serif;
+   font: 16px;
+}
+
+
+ */
+
+/* media Queries */
+
+@media screen and (min-width: 481px) {}
+@media screen and (min-width:768px) {}
+@media screen and (min-width:1024px) {}
+@media screen and (min-width:1200px) {}
+@media screen and (min-width:1201px) {}
+
+
+
+
+
+
+
+

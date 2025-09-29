@@ -1,0 +1,535 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --bgcolor:rgb(18, 59, 106);
+    --fnt-size:1.5rem;
+     --hovercolor:rgb(47, 84, 121);
+}
+
+html{scroll-behavior: smooth;}
+
+body{
+    min-width: 100vh;
+    /* background-image: radial-gradient(steelblue, white); */
+}
+
+/* HEADER SECTION-NAV */
+
+header img{
+    /* padding: -1.5rem; */
+    /* place-content: center; */
+    float:left;  
+}
+
+header{
+   border-bottom: 5px solid rgb(162, 168, 176);
+    padding: 1.5rem;
+    background-color: var(--bgcolor);
+    color: white;
+    position: sticky;
+    top: 0;
+   
+}
+
+
+
+.menu{
+   text-align: right;
+    text-decoration: none;
+    
+    /* text-align: right; */
+}
+
+ .menu li{
+    
+ display: inline-block;
+    margin-inline: var(--fnt-size);
+    color: aliceblue;
+    padding-bottom: 1rem;
+    padding-top: 1rem;
+}
+
+.menu li a{
+    text-decoration: none;
+    color: white;
+    font-size: 1.2rem;
+}
+
+.menu li a:hover, .menu li:focus
+.menu li:visited
+{
+   background-color: rgb(219, 209, 204);
+    color: black;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    text-decoration: underline;
+}
+
+main{
+    flex-grow: 1;
+    
+}
+
+
+/* ACCOUNTING SERVICE SECTION */
+
+main{
+    display: block;
+    margin-left: 4rem;
+  
+    
+}
+
+h3{
+    margin: 3rem;
+    padding: 2rem;
+    /* text-align: center; */
+    font-size: 2rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: -100;
+}
+
+.serv-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: flex-start;
+    margin: 2rem;
+    column-gap: 2em;
+    border-bottom: 0.5px solid rgb(193, 180, 180);
+}
+
+
+
+.ser-1 img{
+    width:70%;
+    display: block;
+    margin-bottom: 2em;
+    overflow-wrap: nowrap;
+}
+
+h4{
+    
+    font-size: 1.5rem;
+}
+
+ul{
+    margin-top: 1rem;
+    line-height: 1.5;
+    white-space: wrap;
+     flex-wrap: wrap;
+    
+}
+
+li{
+    color: rgb(58, 58, 58);
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
+
+.acct-get-started{
+    margin-top: 2rem;
+    margin-bottom: 2em;
+   
+}
+
+.acct-get-started a{
+    font-size: 1rem;
+    font-weight: 700;
+    background-color: var(--bgcolor);
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    border-radius: 0.5rem;
+    text-decoration: none;
+
+}
+
+.acct-get-started a:hover, .acct-get-started a:focus {
+    background-color: var(--hovercolor);
+   
+}
+
+.acct-get-started a:visited, .acct-get-started a {
+    color: orange;
+}
+
+
+/* TAX SERVICE SECTION */
+.tax-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-content:flex-start;
+    column-gap: 2rem;
+    margin: 2em;
+    margin-bottom: 2em;
+    border-bottom: 0.5px solid rgb(193, 180, 180);
+}
+
+.tax-1 img{
+    width: 70%;
+}
+
+.tax-1 h4{
+    font-size: 1.2rem;
+    margin-top: 1rem;
+}
+
+.tax-get-started{
+    margin-top: 2rem;
+    margin-bottom: 2em;
+   
+}
+
+.tax-get-started a{
+    font-size: 1rem;
+    font-weight: 700;
+    background-color: var(--bgcolor);
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    border-radius: 0.5rem;
+    text-decoration: none;
+
+}
+
+.tax-get-started a:hover, .tax-get-started:focus{
+background-color: var(--hovercolor);
+}
+
+.tax-get-started a:visited, .tax-get-started{
+    color: white;
+}
+
+/* FINANCIAL ANALYSIS SECTION */
+.fin-container{
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+justify-content: flex-start;
+align-items: flex-end;
+margin:3rem;
+border-bottom: 0.5px solid rgb(193, 180, 180);
+}
+
+
+.fin-1 img{
+width:50%;
+}
+
+/* TESTIMONIALS SECTION */
+.grid{
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    background-color: papayawhip;
+    margin-right:4rem;
+
+}
+
+.grid h4{
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+
+
+.form-calc{
+    width: 90%;
+    padding-bottom:2rem ;
+    margin-bottom: 1rem;
+    align-items: center;
+    text-align: center;
+
+}
+
+label{
+    margin-top: 2rem;
+    padding-bottom: 2rem;
+    padding-top: 2rem;
+    text-align: center;
+    
+}
+
+.price-label{
+    width: 90%;
+    margin-top: 1rem;
+    text-align: center;
+    padding-left: 2rem;
+    padding: 1rem;
+}
+
+.price-calc{
+    text-align: center;
+}
+
+.price-calc button{
+    text-align: center;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    background-color: var(--bgcolor);
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 1rem;
+}
+
+.price-calc button:hover{
+    background-color: rgb(34, 83, 115);
+    
+}
+   
+
+    
+/* FOOTER SECTION */
+footer{
+    padding: 0.5rem;
+    background-color: var(--bgcolor);
+    color: white;
+    position: sticky;
+    top: 0;
+    text-align: center;
+}
+
+.footer-con{
+    padding: 1rem;
+
+}
+
+.privacy{
+    padding-bottom: 1rem;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.privacy a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+
+.privacy a:hover, .privacy a:focus{
+    color:  rgb(176, 175, 175)y;
+}
+
+.footer-con h5{
+    padding: 10px;
+    font-size: 18px;
+    word-spacing: 3px;
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.footer-con a{
+    font-size: 16px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: white;
+    text-decoration: none;
+}
+
+.footer-con a:hover{
+    color: rgb(176, 175, 175);
+}
+.copy-right{
+    padding: 1rem;
+    font-family: monospace;
+    font-size: 14px;
+}
+
+
+/* CONTACT US STYLING */
+
+.con-body{
+    background-color: whitesmoke;
+}
+
+.contact-section{
+    margin-left: 5rem;
+}
+
+.con-head{
+    margin: 1rem;
+    font-size: 3rem;
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+.con-form{
+    display: flex;
+    flex-direction: row;
+    flex-flow: row;
+    align-content: center;
+    gap: 0px ;
+    margin-bottom: 0.5rem;
+    padding: 5px;    
+
+}
+
+.form-style h4{
+    margin-bottom: 1rem;
+}
+
+.form-style input{
+    width: 90%;
+    padding-right: 20rem;
+    padding-left: 10px;
+    padding-top:1rem;
+    padding-bottom:1rem;
+    margin-bottom: 1rem ;
+    flex-wrap: wrap;
+    background-color: rgba(235, 236, 236, 0.951);
+    border: none;
+    font-size: 1rem;
+     
+}
+
+.form-style textarea{
+    width: 90%;
+    /* display: block; */
+     padding-left: 10px;
+    padding-right: 20rem;
+    padding-top:1rem;
+    padding-bottom:10rem;
+     background-color: rgba(235, 236, 236, 0.951);
+    border: none;
+    font-size: 1rem;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+.form-attach{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1rem;
+    margin-top: 1rem;   
+    cursor: pointer; 
+}
+
+.form-style button{
+    background-color: var(--bgcolor);
+    color: white;
+    width: 90%;
+    padding: 1rem;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer ;
+    text-align: center;
+}
+
+.form-style button:hover{
+    background-color: var(--hovercolor);
+}
+
+.con-detail h4,h5{
+    margin-bottom: 2rem;
+    color: rgb(30, 48, 69) ;
+}
+
+.con-detail h6{
+    font-size: 1.1rem;
+    color: grey;
+    margin-bottom: 4rem;
+}
+
+.con-whatsapp{
+    display: block;
+    margin-top: 2rem;
+    word-spacing: nowrap;
+}
+.con-whatsapp a{
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    background-color: rgb(66, 91, 95);
+    padding: 1.2rem;
+    padding-right: 3rem;
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+    
+}
+
+.con-whatsapp a:hover{
+    background-color: rgb(97, 115, 117);
+}
+
+.whatsapp-btn{
+    display: inline-flex;
+    gap: 2rem;
+    width: 2rem;
+    height: 2rem;
+    flex-wrap:nowrap;
+}
+
+.whatsapp-icon{
+    margin-right: 8px;
+}
+
+
+.con-bizname h4{
+    margin-top: 2rem;
+}
+
+.con-bizname h4,h5 {
+    margin-bottom: 1.3rem;
+    font-size: 1.4rem;
+    color: rgb(42, 78, 119);
+}
+
+.hrs{
+    margin-top: 5.5rem;
+}
+
+
+
+
+
+
+
+/* 
+.con-menu{
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+gap: 20px;
+}
+
+.con-menu li{
+    list-style-type: none;
+    padding: 10px;
+}
+
+.con-menu li a{
+    text-decoration: none;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 400;
+    
+    
+}
+
+.con-menu li a:hover, .con-menu li a:focus{
+    background-color: rgb(219, 209, 204);
+    padding: 1rem;
+    border-radius: 1rem;
+    color: black;
+    text-decoration: underline;
+}    */
+
+/* CONTACT FORM */
+
+
+
+
+
+
+
+
+
